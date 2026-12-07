@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Availability Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Team Availability Tracker</h1>
+        <p>Monitor your team's availability in real time</p>
+    </header>
+
+    <main>
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Members</h3>
+                <p id="totalCount">0</p>
+            </div>
+
+            <div class="stat-card available">
+                <h3>Available</h3>
+                <p id="availableCount">0</p>
+            </div>
+
+            <div class="stat-card busy">
+                <h3>Busy</h3>
+                <p id="busyCount">0</p>
+            </div>
+
+            <div class="stat-card away">
+                <h3>Away</h3>
+                <p id="awayCount">0</p>
+            </div>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="searchInput"
+                placeholder="Search team members...">
+
+            <select id="statusFilter">
+                <option value="All">All Status</option>
+                <option value="Available">Available</option>
+                <option value="Busy">Busy</option>
+                <option value="Away">Away</option>
+            </select>
+        </section>
+
+        <section id="teamContainer" class="team-grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
