@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/team";
+const API_URL = "https://team-availability-tracker-qofp.onrender.com/api/team";
 
 let teamMembers = [];
 
